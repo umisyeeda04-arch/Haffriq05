@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interest of Haffriq Elliya">
+  <meta name="theme-color" content="#f1eee7">
+  <title>Interests — Haffriq Elliya</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+  <script src="interests-music.js" defer></script>
+</head>
+<body>
+  <div class="page-loader" id="page-loader" role="status" aria-label="Loading page" hidden>
+    <span class="loader-mark" aria-hidden="true">H.</span>
+    <span class="loader-line" aria-hidden="true"></span>
+    <span class="loader-text">LOADING</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="haffriq.html" aria-label="Haffriq home">
+        HAFFRIQ<span>.</span>
+      </a>
+
+      <button class="menu-toggle" type="button"
+        aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="journey.html">Journey</a>
+        <a href="skills.html">Skills</a>
+        <a href="interest.html" class="active" aria-current="page">Interest</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="music-toggle" id="music-toggle" type="button"
+        aria-label="Play music" aria-pressed="false">
+        <span aria-hidden="true">▶</span>
+      </button>
+
+      <audio id="site-music" loop preload="metadata">
+        <source src="Song.MPEG" type="audio/MP3">
+      </audio>
+    </div>
+  </header>
+
+  <main>
+<section class="page-hero">
+  <div class="container page-hero-grid">
+    <div class="page-hero-copy">
+      <p class="eyebrow">OUTSIDE THE CLASSROOM</p>
+      <h1>Things that keep<br>me active.</h1>
+      <p class="page-intro">
+        Things that he loves to do other than doing nothing.
+      </p>
+    </div>
+
+    <figure class="page-hero-image">
+      <img src="debat.JPEG" alt="Haffriq speaking during a class activity">
+    </figure>
+  </div>
+</section>
+<section class="section music-section" aria-labelledby="music-heading">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">ON REPEAT</p>
+      <h2 id="music-heading">My <span class="accent-text">music.</span></h2>
+    </div>
+
+    <p class="music-intro">
+      A collection of songs that remind me of different feelings, moments,
+      and little parts of life.
+    </p>
+
+    <div class="music-categories" aria-label="Music categories">
+      <button class="music-category active" type="button" data-category="all">
+        <span aria-hidden="true">♫</span>
+        <strong>All songs</strong>
+        <small>My music collection</small>
+      </button>
+
+      <button class="music-category" type="button" data-category="comfort">
+        <span aria-hidden="true">♫</span>
+        <strong>Comfort songs</strong>
+        <small>Music I never tired of</small>
+      </button>
+
+      <button class="music-category" type="button" data-category="late-night">
+        <span aria-hidden="true">♫</span>
+        <strong>Late-night thoughts</strong>
+        <small>For quiet moments</small>
+      </button>
+
+      <button class="music-category" type="button" data-category="happy">
+        <span aria-hidden="true">♫</span>
+        <strong>Happy moments</strong>
+        <small>Songs that lift my mood</small>
+      </button>
+
+      <button class="music-category" type="button" data-category="nostalgia">
+        <span aria-hidden="true">♫</span>
+        <strong>Nostalgia</strong>
+        <small>Songs that bring memories back</small>
+      </button>
+
+      <button class="music-category" type="button" data-category="repeat">
+        <span aria-hidden="true">↻</span>
+        <strong>On repeat</strong>
+        <small>My current favourites</small>
+      </button>
+    </div>
+
+    <div class="music-layout">
+      <div class="song-list" aria-label="Song list">
+        <button
+          class="song-row active"
+          type="button"
+          data-title="Baby Wow"
+          data-artist="KAROL G,Feat. Judeline & Rusowsky "
+          data-category="repeat happy"
+          data-src="KAROL G - BbY WOW (Lyrics) Feat. Judeline & Rusowsky.MPEG"
+        >
+          <span class="song-cover" aria-hidden="true">♫</span>
+          <span>
+            <strong>Baby Wow</strong>
+            <small>KAROL G,Feat. Judeline & Rusowsky</small>
+          </span>
+          <span class="song-play" aria-hidden="true">▶</span>
+        </button>
+
+        <button
+          class="song-row"
+          type="button"
+          data-title="Makasih Tuhan"
+          data-artist="Tenxi"
+          data-category="happy repeat, comfort"
+          data-src="Makasih Tuhan.MPEG"
+        >
+          <span class="song-cover" aria-hidden="true">♫</span>
+          <span>
+            <strong>Makasih Tuhan</strong>
+            <small>Tenxi</small>
+          </span>
+          <span class="song-play" aria-hidden="true">▶</span>
+        </button>
+
+        <button
+          class="song-row"
+          type="button"
+          data-title=" STAY HERE 4 LIFE "
+          data-artist="A$AP Rocky ft. Brent Faiyaz"
+          data-category="happy repeat"
+          data-src="A$AP Rocky - STAY HERE 4 LIFE (Visualizer) ft. Brent Faiyaz.MPEG"
+        >
+          <span class="song-cover" aria-hidden="true">♫</span>
+          <span>
+            <strong>STAY HERE 4 LIFE</strong>
+            <small>A$AP Rocky ft. Brent Faiyaz</small>
+          </span>
+          <span class="song-play" aria-hidden="true">▶</span>
+        </button>
+
+        <button
+          class="song-row"
+          type="button"
+          data-title="EW"
+          data-artist="JOJI"
+          data-category="late-night though,Comfort Song"
+          data-src="Joji - Ew.MPEG"
+        >
+          <span class="song-cover" aria-hidden="true">♫</span>
+          <span>
+            <strong>EW</strong>
+            <small>JOJI</small>
+          </span>
+          <span class="song-play" aria-hidden="true">▶</span>
+        </button>
+
+        <button
+          class="song-row"
+          type="button"
+          data-title=" Sprinter"
+          data-artist="Central Cee x Dave"
+          data-category=" happy repeat,nostalgia"
+          data-src="Central Cee x Dave - Sprinter.MPEG"
+        >
+          <span class="song-cover" aria-hidden="true">♫</span>
+          <span>
+            <strong> Sprinter</strong>
+            <small>Central Cee x Dave</small>
+          </span>
+          <span class="song-play" aria-hidden="true">▶</span>
+        </button>
+      </div>
+
+      <aside class="music-note" aria-live="polite">
+        <p class="eyebrow">A NOTE BEHIND THE SONG</p>
+        <h3 id="selected-song-title">EW</h3>
+        <p id="selected-song-note">
+          A song that make me keep motivated.
+        </p>
+      </aside>
+    </div>
+
+    <div class="music-player" aria-label="Music player">
+      <div class="player-current">
+        <span class="song-cover" aria-hidden="true">♫</span>
+        <span>
+          <strong id="player-title">Ew</strong>
+          <small id="player-artist">Joji</small>
+        </span>
+      </div>
+
+      <div class="player-controls">
+        <button id="previous-song" type="button" aria-label="Previous song">←</button>
+        <button
+          id="play-pause-song"
+          class="player-play"
+          type="button"
+          aria-label="Play song"
+        >▶</button>
+        <button id="next-song" type="button" aria-label="Next song">→</button>
+      </div>
+
+      <span class="player-time" id="player-current-time">0:00</span>
+      <input
+        class="player-progress"
+        id="player-progress"
+        type="range"
+        min="0"
+        max="100"
+        value="0"
+        aria-label="Song progress"
+      >
+      <span class="player-duration" id="player-duration">0:00</span>
+
+      <label class="player-volume">
+        Volume
+        <input
+          id="player-volume"
+          type="range"
+          min="0"
+          max="1"
+          step="0.01"
+          value="0.7"
+        >
+      </label>
+
+      <audio id="music-player" preload="metadata"></audio>
+    </div>
+  </div>
+</section>
+
+<section class="section interests-list-section" aria-label="My interests">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">WHAT HE ENJOY</p>
+      <h2>My <span class="accent-text">interests.</span></h2>
+    </div>
+
+    <div class="interests-layout">
+      <div class="editorial-grid">
+        <article class="editorial-card">
+          <span class="timeline-label">01 / SPORT</span>
+          <h3>Futsal</h3>
+          <p>I enjoy playing futsal, which can help him practising technique and building teamwork.</p>
+        </article>
+
+        <article class="editorial-card">
+          <span class="timeline-label">02 / SPORT</span>
+          <h3>Rugby</h3>
+          <p>Rugby is part of his sports background. he have played as Centre and Wing and represented his school and Miri district.</p>
+        </article>
+
+        <article class="editorial-card">
+          <span class="timeline-label">03 / MOVEMENT</span>
+          <h3>Running &amp; fitness</h3>
+          <p>Running and fitness help him stay active and work on discipline and physical development.</p>
+        </article>
+
+        <article class="editorial-card">
+          <span class="timeline-label">04 / DIGITAL</span>
+          <h3>Web development</h3>
+          <p>he loves learning HTML, CSS and JavaScript and exploring how websites are designed and built.</p>
+        </article>
+
+        <article class="editorial-card">
+          <span class="timeline-label">05 / CREATIVE</span>
+          <h3>Graphic design</h3>
+          <p>he enjoy exploring digital design projects, including posters, presentations and design concepts.</p>
+        </article>
+
+        <article class="editorial-card">
+          <span class="timeline-label">06 / LEISURE</span>
+          <h3> gaming</h3>
+          <p> gaming are interests he enjoy in his free time.</p>
+        </article>
+      </div>
+
+      <div class="interest-gallery" aria-label="Photos of my interests">
+        <figure>
+          <img src="futsal1.JPEG" alt="Football or futsal">
+        </figure>
+        <figure>
+          <img src="rugby.JPEG" alt="Playing rugby">
+        </figure>
+        <figure>
+          <img src="rugby4.JPEG" alt="Running and fitness">
+        </figure>
+        <figure>
+          <img src="coding.JPEG" alt="Web development">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+    <section class="section inspiration-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">INSPIRATION &amp; MOTIVATION</p>
+          <h2>Someone who <span class="accent-text">inspires me.</span></h2>
+        </div>
+
+        <div class="inspiration-grid">
+          <div class="inspiration-photos" aria-label="Photos of someone who inspires me">
+            <img src="CR7.JPEG" alt="Cristiano Ronaldo, one of my inspirations" loading="lazy">
+            <img src="cr72.JPEG" alt="Cristiano Ronaldo during a match" loading="lazy">
+            <img src="cr73.JPEG" alt="Cristiano Ronaldo celebrating" loading="lazy">
+          </div>
+
+          <div class="inspiration-copy">
+            <p class="eyebrow">CRISTIANO RONALDO</p>
+            <h3>Discipline. Dedication. Determination.</h3>
+            <p>
+              Cristiano Ronaldo inspires me through his discipline, hard work
+              and commitment to improving. His journey reminds me that progress
+              takes patience, consistent effort and belief in himself.
+            </p>
+            <p>
+              i am trying to bring that mindset into my own life: keep learning,
+              stay focused on my goals and continue working to become someone better.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Umi Rasyeeda</p>
+      <p>Kuching, Sarawak, Malaysia</p>
+      <a href="contact.html">Get in touch ↗</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
